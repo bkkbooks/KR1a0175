@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR1a0175/v1
+canonical_location: https://kanripo.org/bkk/KR1a0175/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 周易繫辭明氏注一卷
+  identifiers:
+    krp: KR1a0175
+  tags:
+    kr-categories: KR1a
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR1a0175.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - seq: 1
+    filename: KR1a0175_001.yaml
+    hash: sha256:2a9529fb97e7a63ccdbdf963219cf0b02487b85397f31fd14f3262ea609860a2
+  markers:
+  - seq: 1
+    role: markers
+    filename: assets/KR1a0175_001.markers.yaml
+    hash: sha256:9726247e4ecd448630b24a5be40a01c5f161cf9d74e528acf65bd6a4fb860e84
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR1a0175_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 84
+  label: 周易繫辭明氏注
+  type: section
+  level: 1
+hash: sha256:1eed66b98d0a7a91887ac2fac9ff22fff2b078edfc35494f38bbefe35e938187

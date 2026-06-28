@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1a0175/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 周易繫辭明氏注繫辭上傳通乎晝夜之道而知知音智陸德明釋文引荀爽荀柔之明僧紹易有君子之道四焉釋文聖人之道明僧紹作君子之道繫辭下傳何以守位曰仁釋文曰人王肅卞伯玉桓元明僧紹作仁
+  hash: sha256:fb91205020b9bd88854440a0bda417525e3cadfd6191ee36561d9f64e12d2bf5
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR1a0175_CHANT_001-1a.1-h}
+metadata:
+  title: 周易繫辭明氏注一卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR1a0175.xml
+hash: sha256:2a9529fb97e7a63ccdbdf963219cf0b02487b85397f31fd14f3262ea609860a2

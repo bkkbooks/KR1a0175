@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1a0175/v1
 canonical_location: https://kanripo.org/bkk/KR1a0175/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 周易繫辭明氏注一卷
   identifiers:
@@ -36,4 +36,4 @@ table_of_contents:
   label: 周易繫辭明氏注
   type: section
   level: 1
-hash: sha256:1eed66b98d0a7a91887ac2fac9ff22fff2b078edfc35494f38bbefe35e938187
+hash: sha256:963378904e82bcba692d91da64ee12d8ed0069c36a417266e13f74130af6fd6c
